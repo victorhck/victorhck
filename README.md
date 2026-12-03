@@ -35,11 +35,11 @@ Here are some ideas to get you started:
 
 ## Últimos artículos en mi blog:
 <!-- BLOG-POST-LIST:START -->
+- [Recopilación del boletín de noticias de la Free Software Foundation – diciembre de 2026](https://victorhckinthefreeworld.com/2026/12/02/recopilacion-del-boletin-de-noticias-de-la-free-software-foundation-diciembre-de-2026/)
 - [Modificar los atajos de teclado en el navegador Firefox](https://victorhckinthefreeworld.com/2026/12/01/modificar-atajos-de-teclado-firefox/)
 - [¿Por qué seguir escribiendo?](https://victorhckinthefreeworld.com/2026/11/29/por-que-seguir-escribiendo/)
 - [Agama es el primer instalador de un sistema operativo que podrá realizar las tareas junto una IA](https://victorhckinthefreeworld.com/2026/11/24/agama-primer-instalador-ia/)
 - [#openSUSE Tumbleweed revisión de la semana 47 de 2026](https://victorhckinthefreeworld.com/2026/11/20/opensuse-tumbleweed-revision-de-la-semana-47-de-2026/)
-- [Conectar el reproductor Strawberry con nuestro servidor de música Navidrome en Linux](https://victorhckinthefreeworld.com/2026/11/17/conectar-el-reproductor-strawberry-con-nuestro-servidor-de-musica-navidrome-en-linux/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Canal de Telegram del blog

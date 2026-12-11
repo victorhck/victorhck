@@ -35,11 +35,11 @@ Here are some ideas to get you started:
 
 ## Últimos artículos en mi blog:
 <!-- BLOG-POST-LIST:START -->
+- [#openSUSE Tumbleweed revisión de la semana 50 de 2026](https://victorhckinthefreeworld.com/2026/12/11/opensuse-tumbleweed-revision-de-la-semana-50-de-2026/)
 - [#openSUSE Tumbleweed revisión de las semanas 48 y 49 de 2026](https://victorhckinthefreeworld.com/2026/12/05/opensuse-tumbleweed-revision-de-las-semanas-48-y-49-de-2026/)
 - [Recopilación del boletín de noticias de la Free Software Foundation – diciembre de 2026](https://victorhckinthefreeworld.com/2026/12/02/recopilacion-del-boletin-de-noticias-de-la-free-software-foundation-diciembre-de-2026/)
 - [Modificar los atajos de teclado en el navegador Firefox](https://victorhckinthefreeworld.com/2026/12/01/modificar-atajos-de-teclado-firefox/)
 - [¿Por qué seguir escribiendo?](https://victorhckinthefreeworld.com/2026/11/29/por-que-seguir-escribiendo/)
-- [Agama es el primer instalador de un sistema operativo que podrá realizar las tareas junto una IA](https://victorhckinthefreeworld.com/2026/11/24/agama-primer-instalador-ia/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Canal de Telegram del blog

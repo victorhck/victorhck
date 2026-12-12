@@ -35,11 +35,11 @@ Here are some ideas to get you started:
 
 ## Últimos artículos en mi blog:
 <!-- BLOG-POST-LIST:START -->
+- [Marknote 1.7. Estrenando la nueva edición de bloques](https://victorhckinthefreeworld.com/2026/12/11/marknote-1-7-estrenando-la-nueva-edicion-de-bloques/)
 - [#openSUSE Tumbleweed revisión de la semana 50 de 2026](https://victorhckinthefreeworld.com/2026/12/11/opensuse-tumbleweed-revision-de-la-semana-50-de-2026/)
 - [#openSUSE Tumbleweed revisión de las semanas 48 y 49 de 2026](https://victorhckinthefreeworld.com/2026/12/05/opensuse-tumbleweed-revision-de-las-semanas-48-y-49-de-2026/)
 - [Recopilación del boletín de noticias de la Free Software Foundation – diciembre de 2026](https://victorhckinthefreeworld.com/2026/12/02/recopilacion-del-boletin-de-noticias-de-la-free-software-foundation-diciembre-de-2026/)
 - [Modificar los atajos de teclado en el navegador Firefox](https://victorhckinthefreeworld.com/2026/12/01/modificar-atajos-de-teclado-firefox/)
-- [¿Por qué seguir escribiendo?](https://victorhckinthefreeworld.com/2026/11/29/por-que-seguir-escribiendo/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Canal de Telegram del blog

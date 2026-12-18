@@ -35,11 +35,11 @@ Here are some ideas to get you started:
 
 ## Últimos artículos en mi blog:
 <!-- BLOG-POST-LIST:START -->
+- [#openSUSE Tumbleweed revisión de la semana 51 de 2026](https://victorhckinthefreeworld.com/2026/12/18/opensuse-tumbleweed-revision-de-la-semana-51-de-2026/)
 - [Publicado Agama 26](https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/)
 - [Utilizar la nueva «mini ventana» en el navegador Firefox](https://victorhckinthefreeworld.com/2026/12/15/utilizar-la-nueva-mini-ventana-en-el-navegador-firefox/)
 - [Marknote 1.7. Estrenando la nueva edición de bloques](https://victorhckinthefreeworld.com/2026/12/11/marknote-1-7-estrenando-la-nueva-edicion-de-bloques/)
 - [#openSUSE Tumbleweed revisión de la semana 50 de 2026](https://victorhckinthefreeworld.com/2026/12/11/opensuse-tumbleweed-revision-de-la-semana-50-de-2026/)
-- [#openSUSE Tumbleweed revisión de las semanas 48 y 49 de 2026](https://victorhckinthefreeworld.com/2026/12/05/opensuse-tumbleweed-revision-de-las-semanas-48-y-49-de-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Canal de Telegram del blog

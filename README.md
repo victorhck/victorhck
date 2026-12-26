@@ -35,11 +35,11 @@ Here are some ideas to get you started:
 
 ## Últimos artículos en mi blog:
 <!-- BLOG-POST-LIST:START -->
+- [#openSUSE Tumbleweed revisión de la semana 52 de 2026](https://victorhckinthefreeworld.com/2026/12/26/opensuse-tumbleweed-revision-de-la-semana-52-de-2026/)
+- [Las propuestas de Tokamak para el entorno de escritorio Plasma de #KDE](https://victorhckinthefreeworld.com/2026/12/26/las-propuestas-de-tokamak-para-el-entorno-de-escritorio-plasma-de-kde/)
 - [Tokamak una propuesta para un nuevo sistema de diseño #KDE](https://victorhckinthefreeworld.com/2026/12/25/tokamak-una-propuesta-para-un-nuevo-sistema-de-diseno-kde/)
 - [#openSUSE Tumbleweed revisión de la semana 51 de 2026](https://victorhckinthefreeworld.com/2026/12/18/opensuse-tumbleweed-revision-de-la-semana-51-de-2026/)
 - [Publicado Agama 26](https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/)
-- [Utilizar la nueva «mini ventana» en el navegador Firefox](https://victorhckinthefreeworld.com/2026/12/15/utilizar-la-nueva-mini-ventana-en-el-navegador-firefox/)
-- [Marknote 1.7. Estrenando la nueva edición de bloques](https://victorhckinthefreeworld.com/2026/12/11/marknote-1-7-estrenando-la-nueva-edicion-de-bloques/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Canal de Telegram del blog

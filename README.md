@@ -35,11 +35,11 @@ Here are some ideas to get you started:
 
 ## Últimos artículos en mi blog:
 <!-- BLOG-POST-LIST:START -->
+- [Prueba este script para probar Tokamak sin sustituir tu escritorio #KDE Plasma](https://victorhckinthefreeworld.com/2026/12/27/prueba-este-script-para-probar-tokamak-sin-sustituir-tu-escritorio-kde-plasma/)
 - [#openSUSE Tumbleweed revisión de la semana 52 de 2026](https://victorhckinthefreeworld.com/2026/12/26/opensuse-tumbleweed-revision-de-la-semana-52-de-2026/)
 - [Las propuestas de Tokamak para el entorno de escritorio Plasma de #KDE](https://victorhckinthefreeworld.com/2026/12/26/las-propuestas-de-tokamak-para-el-entorno-de-escritorio-plasma-de-kde/)
 - [Tokamak una propuesta para un nuevo sistema de diseño #KDE](https://victorhckinthefreeworld.com/2026/12/25/tokamak-una-propuesta-para-un-nuevo-sistema-de-diseno-kde/)
 - [#openSUSE Tumbleweed revisión de la semana 51 de 2026](https://victorhckinthefreeworld.com/2026/12/18/opensuse-tumbleweed-revision-de-la-semana-51-de-2026/)
-- [Publicado Agama 26](https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Canal de Telegram del blog
